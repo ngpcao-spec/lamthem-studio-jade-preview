@@ -1,5 +1,5 @@
-import { icon } from './icons.js?v=00339b6420756da6';
-import { escapeHtml } from '../utils/html.js?v=00339b6420756da6';
+import { icon } from './icons.js?v=c8ad1c823d3fe066';
+import { escapeHtml } from '../utils/html.js?v=c8ad1c823d3fe066';
 
 export function renderHeaderLocation(city) {
   return '<button class="jade-header-location" type="button" data-action="location">'

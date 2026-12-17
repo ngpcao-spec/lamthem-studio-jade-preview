@@ -1,10 +1,10 @@
-import { icon } from '../components/icons.js?v=00339b6420756da6';
-import { jadeMissionCover, jadeThumbnail } from '../components/jade-illustrations.js?v=00339b6420756da6';
-import { TIME_ZONE, timeInVietnam } from '../domain/calendar.js?v=00339b6420756da6';
-import { notificationLink } from '../domain/notification-links.js?v=00339b6420756da6';
-import { recruitmentVnd } from '../domain/recruitment.js?v=00339b6420756da6';
-import { escapeHtml as html } from '../utils/html.js?v=00339b6420756da6';
-import { resolutionButtons } from './mission-resolution.js?v=00339b6420756da6';
+import { icon } from '../components/icons.js?v=c8ad1c823d3fe066';
+import { jadeMissionCover, jadeThumbnail } from '../components/jade-illustrations.js?v=c8ad1c823d3fe066';
+import { TIME_ZONE, timeInVietnam } from '../domain/calendar.js?v=c8ad1c823d3fe066';
+import { notificationLink } from '../domain/notification-links.js?v=c8ad1c823d3fe066';
+import { recruitmentVnd } from '../domain/recruitment.js?v=c8ad1c823d3fe066';
+import { escapeHtml as html } from '../utils/html.js?v=c8ad1c823d3fe066';
+import { resolutionButtons } from './mission-resolution.js?v=c8ad1c823d3fe066';
 
 const day = new Intl.DateTimeFormat('vi-VN', { timeZone: TIME_ZONE, dateStyle: 'short' });
 const distance = new Intl.NumberFormat('vi-VN', { maximumFractionDigits: 1 });

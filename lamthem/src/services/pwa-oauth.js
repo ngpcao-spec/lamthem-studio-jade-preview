@@ -1,5 +1,5 @@
-import { oauthReturnUrl } from './account-auth.js?v=00339b6420756da6';
-import { appleMobileDevice, standaloneContext } from './pwa-context.js?v=00339b6420756da6';
+import { oauthReturnUrl } from './account-auth.js?v=c8ad1c823d3fe066';
+import { appleMobileDevice, standaloneContext } from './pwa-context.js?v=c8ad1c823d3fe066';
 
 const returnMessage = 'lamthem-google-return';
 const returnWindowKey = 'lamthem.google-window.v1';

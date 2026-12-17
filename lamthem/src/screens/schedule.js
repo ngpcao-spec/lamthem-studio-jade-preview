@@ -1,5 +1,5 @@
-import { WEEKDAYS, longDate, weekdayIndex, timeRange, isTime, isDay, todayInVietnam } from '../domain/calendar.js?v=00339b6420756da6';
-import { icon } from '../components/icons.js?v=00339b6420756da6';
+import { WEEKDAYS, longDate, weekdayIndex, timeRange, isTime, isDay, todayInVietnam } from '../domain/calendar.js?v=c8ad1c823d3fe066';
+import { icon } from '../components/icons.js?v=c8ad1c823d3fe066';
 
 const weekdayLabels = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'];
 const presets = [

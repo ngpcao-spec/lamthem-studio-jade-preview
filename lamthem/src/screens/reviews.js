@@ -1,6 +1,6 @@
-import { icon } from '../components/icons.js?v=00339b6420756da6';
-import { TIME_ZONE } from '../domain/calendar.js?v=00339b6420756da6';
-import { escapeHtml as html } from '../utils/html.js?v=00339b6420756da6';
+import { icon } from '../components/icons.js?v=c8ad1c823d3fe066';
+import { TIME_ZONE } from '../domain/calendar.js?v=c8ad1c823d3fe066';
+import { escapeHtml as html } from '../utils/html.js?v=c8ad1c823d3fe066';
 
 const stars = [1, 2, 3, 4, 5];
 const formatter = new Intl.DateTimeFormat('vi-VN', { timeZone: TIME_ZONE, dateStyle: 'short', timeStyle: 'short' });
