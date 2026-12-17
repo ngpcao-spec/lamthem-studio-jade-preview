@@ -1,5 +1,5 @@
-import { icon } from '../components/icons.js?v=c8ad1c823d3fe066';
-import { escapeHtml } from '../utils/html.js?v=c8ad1c823d3fe066';
+import { icon } from '../components/icons.js?v=a472ade6cbaa7615';
+import { escapeHtml } from '../utils/html.js?v=a472ade6cbaa7615';
 
 export function renderMessageCenter(threads = [], accepted = {}) {
   const unread = new Set(threads.map(item => item.conversation));

@@ -1,7 +1,7 @@
-import { icon } from '../components/icons.js?v=c8ad1c823d3fe066';
-import { jadeThumbnail } from '../components/jade-illustrations.js?v=c8ad1c823d3fe066';
-import { formatHourlyMinimum, parseHourlyMinimum, searchActivityCatalogue } from '../domain/worker-activities.js?v=c8ad1c823d3fe066';
-import { escapeHtml } from '../utils/html.js?v=c8ad1c823d3fe066';
+import { icon } from '../components/icons.js?v=a472ade6cbaa7615';
+import { jadeThumbnail } from '../components/jade-illustrations.js?v=a472ade6cbaa7615';
+import { formatHourlyMinimum, parseHourlyMinimum, searchActivityCatalogue } from '../domain/worker-activities.js?v=a472ade6cbaa7615';
+import { escapeHtml } from '../utils/html.js?v=a472ade6cbaa7615';
 
 const title = 'Công việc và mức lương';
 

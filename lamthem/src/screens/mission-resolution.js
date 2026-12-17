@@ -1,4 +1,4 @@
-import { escapeHtml as html } from '../utils/html.js?v=c8ad1c823d3fe066';
+import { escapeHtml as html } from '../utils/html.js?v=a472ade6cbaa7615';
 
 const operations = {
   confirm_work: { label: 'Xác nhận hoàn thành', note: 'Xác nhận người này đã hoàn thành công việc. Tiền công sẽ được xử lý riêng.' },

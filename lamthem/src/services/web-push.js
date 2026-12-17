@@ -1,6 +1,6 @@
-import { pushState, retireBindings } from '../../push-state.js?v=c8ad1c823d3fe066';
-import { oauthReturnUrl } from './account-auth.js?v=c8ad1c823d3fe066';
-import { appleMobileDevice, standaloneContext } from './pwa-context.js?v=c8ad1c823d3fe066';
+import { pushState, retireBindings } from '../../push-state.js?v=a472ade6cbaa7615';
+import { oauthReturnUrl } from './account-auth.js?v=a472ade6cbaa7615';
+import { appleMobileDevice, standaloneContext } from './pwa-context.js?v=a472ade6cbaa7615';
 
 function deviceLabel(env) {
   return appleMobileDevice(env.navigator) ?? (/Android/.test(env.navigator.userAgent ?? '') ? 'Android' : 'Trình duyệt');

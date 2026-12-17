@@ -1,8 +1,8 @@
-import { timeInVietnam, timeRange, todayInVietnam, weekdayIndex } from '../domain/calendar.js?v=c8ad1c823d3fe066';
-import { compactJob } from '../components/cards.js?v=c8ad1c823d3fe066';
-import { icon } from '../components/icons.js?v=c8ad1c823d3fe066';
-import { escapeHtml } from '../utils/html.js?v=c8ad1c823d3fe066';
-import { upcomingMission } from './invitations.js?v=c8ad1c823d3fe066';
+import { timeInVietnam, timeRange, todayInVietnam, weekdayIndex } from '../domain/calendar.js?v=a472ade6cbaa7615';
+import { compactJob } from '../components/cards.js?v=a472ade6cbaa7615';
+import { icon } from '../components/icons.js?v=a472ade6cbaa7615';
+import { escapeHtml } from '../utils/html.js?v=a472ade6cbaa7615';
+import { upcomingMission } from './invitations.js?v=a472ade6cbaa7615';
 
 export function availabilityLabel(expiry, now = new Date()) {
   if (!expiry || expiry <= now) return 'Bật để nhận lời mời';

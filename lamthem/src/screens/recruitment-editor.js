@@ -1,12 +1,12 @@
-import { todayInVietnam } from '../domain/calendar.js?v=c8ad1c823d3fe066';
+import { todayInVietnam } from '../domain/calendar.js?v=a472ade6cbaa7615';
 import {
   civilSlot, EMPTY_REQUEST_SLOT, newRecruitment, recruitmentPayload, validateRecruitment,
-} from '../domain/recruitment.js?v=c8ad1c823d3fe066';
-import { canRecordRecruitmentVoice, recordRecruitmentVoice } from '../services/recruitment-voice.js?v=c8ad1c823d3fe066';
-import { recruitmentBudget, recruitmentForm, recruitmentReview, recruitmentVoice } from './recruitment.js?v=c8ad1c823d3fe066';
-import { createRecruitmentMatching } from './recruitment-matching.js?v=c8ad1c823d3fe066';
-import { invitationProgress } from './invitations.js?v=c8ad1c823d3fe066';
-import { resolutionForm, resolutionReason } from './mission-resolution.js?v=c8ad1c823d3fe066';
+} from '../domain/recruitment.js?v=a472ade6cbaa7615';
+import { canRecordRecruitmentVoice, recordRecruitmentVoice } from '../services/recruitment-voice.js?v=a472ade6cbaa7615';
+import { recruitmentBudget, recruitmentForm, recruitmentReview, recruitmentVoice } from './recruitment.js?v=a472ade6cbaa7615';
+import { createRecruitmentMatching } from './recruitment-matching.js?v=a472ade6cbaa7615';
+import { invitationProgress } from './invitations.js?v=a472ade6cbaa7615';
+import { resolutionForm, resolutionReason } from './mission-resolution.js?v=a472ade6cbaa7615';
 
 const fields = [
   'description', 'activity_code', 'headcount', 'timing', 'address', 'area', 'address_alias',

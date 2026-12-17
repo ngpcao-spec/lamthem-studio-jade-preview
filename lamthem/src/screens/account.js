@@ -1,8 +1,8 @@
-import { icon } from '../components/icons.js?v=c8ad1c823d3fe066';
-import { meta, rowButton } from '../components/cards.js?v=c8ad1c823d3fe066';
-import { escapeHtml } from '../utils/html.js?v=c8ad1c823d3fe066';
-import { googleAvatar, RADIUS_OPTIONS } from '../services/profile-repository.js?v=c8ad1c823d3fe066';
-import { PROFILE_SECTIONS } from './profile.js?v=c8ad1c823d3fe066';
+import { icon } from '../components/icons.js?v=a472ade6cbaa7615';
+import { meta, rowButton } from '../components/cards.js?v=a472ade6cbaa7615';
+import { escapeHtml } from '../utils/html.js?v=a472ade6cbaa7615';
+import { googleAvatar, RADIUS_OPTIONS } from '../services/profile-repository.js?v=a472ade6cbaa7615';
+import { PROFILE_SECTIONS } from './profile.js?v=a472ade6cbaa7615';
 
 const googleMark = `<svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48">
   <path fill="#4285F4" d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11a9.4 9.4 0 0 1-4.1 6.2v5.1h6.6c3.8-3.5 6.1-8.7 6.1-15z"/>
