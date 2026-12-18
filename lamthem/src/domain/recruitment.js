@@ -1,4 +1,4 @@
-import { isDay, isTime, minutesOf, shiftDays, timeInVietnam, todayInVietnam, vietnamInstant } from './calendar.js?v=a472ade6cbaa7615';
+import { isDay, isTime, minutesOf, shiftDays, timeInVietnam, todayInVietnam, vietnamInstant } from './calendar.js?v=b11e1d7b79ea2398';
 
 const maxHeadcount = 2_147_483_647;
 export const EMPTY_REQUEST_SLOT = { day: '', start: '', end: '' };

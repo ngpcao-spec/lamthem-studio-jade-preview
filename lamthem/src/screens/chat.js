@@ -1,5 +1,5 @@
-import { compressChatPhoto } from '../services/chat-photo.js?v=a472ade6cbaa7615';
-import { chatBroadcast, chatClosure, chatRow, chatThread } from './chat-view.js?v=a472ade6cbaa7615';
+import { compressChatPhoto } from '../services/chat-photo.js?v=b11e1d7b79ea2398';
+import { chatBroadcast, chatClosure, chatRow, chatThread } from './chat-view.js?v=b11e1d7b79ea2398';
 
 const closed = 'Cuộc trò chuyện đã đóng hoặc không còn quyền gửi.';
 const unavailable = 'Chưa mở được cuộc trò chuyện. Vui lòng thử lại.';

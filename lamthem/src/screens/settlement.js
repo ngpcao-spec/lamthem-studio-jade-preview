@@ -1,5 +1,5 @@
-import { prepareBankQr } from '../services/settlement-repository.js?v=a472ade6cbaa7615';
-import { canIncludeAmount, settlementView } from './settlement-view.js?v=a472ade6cbaa7615';
+import { prepareBankQr } from '../services/settlement-repository.js?v=b11e1d7b79ea2398';
+import { canIncludeAmount, settlementView } from './settlement-view.js?v=b11e1d7b79ea2398';
 
 const titles = { detail: 'Thanh toán', team: 'Thanh toán cho đội', income: 'Thu nhập', bank: 'Mã QR ngân hàng' };
 const failures = {

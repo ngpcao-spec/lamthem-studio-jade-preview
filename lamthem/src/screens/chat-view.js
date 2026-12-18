@@ -1,7 +1,7 @@
-import { icon } from '../components/icons.js?v=a472ade6cbaa7615';
-import { TIME_ZONE, timeInVietnam } from '../domain/calendar.js?v=a472ade6cbaa7615';
-import { googleAvatar } from '../services/profile-repository.js?v=a472ade6cbaa7615';
-import { escapeHtml as html } from '../utils/html.js?v=a472ade6cbaa7615';
+import { icon } from '../components/icons.js?v=b11e1d7b79ea2398';
+import { TIME_ZONE, timeInVietnam } from '../domain/calendar.js?v=b11e1d7b79ea2398';
+import { googleAvatar } from '../services/profile-repository.js?v=b11e1d7b79ea2398';
+import { escapeHtml as html } from '../utils/html.js?v=b11e1d7b79ea2398';
 
 const day = new Intl.DateTimeFormat('vi-VN', { timeZone: TIME_ZONE, dateStyle: 'short' });
 const dateTime = value => day.format(new Date(value)) + ' · ' + timeInVietnam(new Date(value));

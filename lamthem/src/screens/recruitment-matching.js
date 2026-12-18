@@ -1,8 +1,8 @@
-import { icon } from '../components/icons.js?v=a472ade6cbaa7615';
-import { currentPosition } from '../services/live-availability.js?v=a472ade6cbaa7615';
-import { RADIUS_OPTIONS } from '../services/profile-repository.js?v=a472ade6cbaa7615';
-import { escapeHtml as html } from '../utils/html.js?v=a472ade6cbaa7615';
-import { invitationConfirmation, invitationMessages } from './invitations.js?v=a472ade6cbaa7615';
+import { icon } from '../components/icons.js?v=b11e1d7b79ea2398';
+import { currentPosition } from '../services/live-availability.js?v=b11e1d7b79ea2398';
+import { RADIUS_OPTIONS } from '../services/profile-repository.js?v=b11e1d7b79ea2398';
+import { escapeHtml as html } from '../utils/html.js?v=b11e1d7b79ea2398';
+import { invitationConfirmation, invitationMessages } from './invitations.js?v=b11e1d7b79ea2398';
 
 const title = 'Chọn người';
 const labels = { manual: 'Tự chọn', auto: 'Tự động', favorites: 'Người yêu thích' };

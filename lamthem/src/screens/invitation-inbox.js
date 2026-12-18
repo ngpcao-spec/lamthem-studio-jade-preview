@@ -1,6 +1,6 @@
-import { invitationDetail, invitationList, invitationMessages, invitationNotifications } from './invitations.js?v=a472ade6cbaa7615';
-import { currentPosition } from '../services/live-availability.js?v=a472ade6cbaa7615';
-import { resolutionForm, resolutionReason } from './mission-resolution.js?v=a472ade6cbaa7615';
+import { invitationDetail, invitationList, invitationMessages, invitationNotifications } from './invitations.js?v=b11e1d7b79ea2398';
+import { currentPosition } from '../services/live-availability.js?v=b11e1d7b79ea2398';
+import { resolutionForm, resolutionReason } from './mission-resolution.js?v=b11e1d7b79ea2398';
 
 const empty = () => ({ items: [], next: null, ready: false, loading: false, error: false });
 const detailTitle = 'Lời mời làm việc';
@@ -62,7 +62,7 @@ export function createInvitationInbox({ sheet, body, showSheet, repository, owne
     clearTimeout(expiry);
     state.value = result.invitation;
     state.uncertain = Boolean(options.uncertain);
-    showSheet(state.value.state === 'accepted' || state.value.mission ? 'Công việc đã nhận' : detailTitle,
+    showSheet(state.value.activity || detailTitle,
       invitationDetail(state.value, { confirmCancel: state.confirmCancel, ...options,
         estimating: state.estimating, estimateConsent: state.estimateConsent }));
     if (state.value.state === 'open' && !state.uncertain && !state.busy) {

@@ -1,5 +1,5 @@
-import { icon } from './icons.js?v=a472ade6cbaa7615';
-import { escapeHtml } from '../utils/html.js?v=a472ade6cbaa7615';
+import { icon } from './icons.js?v=b11e1d7b79ea2398';
+import { escapeHtml } from '../utils/html.js?v=b11e1d7b79ea2398';
 
 export function renderHeaderLocation(city) {
   return '<button class="jade-header-location" type="button" data-action="location">'
@@ -25,7 +25,7 @@ export function tabFromHash(hash) {
 export function renderNavigation(element) {
   element.innerHTML = `<div class="nav-inner">
     ${NAV_TABS.map(({ id, label, glyph }) => `<a href="#/${id}" data-screen="${id}">
-      <span class="nav-icon">${icon(glyph)}${id === 'messages' ? '<small class="jade-nav-unread" hidden aria-hidden="true"></small>' : ''}</span><span>${label}</span>
+      <span class="nav-icon">${icon(glyph)}<span class="jade-nav-active">${icon(glyph + 'Filled')}</span>${id === 'messages' ? '<small class="jade-nav-unread" hidden aria-hidden="true"></small>' : ''}</span><span>${label}</span>
     </a>`).join('')}
   </div>`;
 }

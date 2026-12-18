@@ -1,10 +1,10 @@
-import { icon } from '../components/icons.js?v=a472ade6cbaa7615';
-import { todayInVietnam } from '../domain/calendar.js?v=a472ade6cbaa7615';
+import { icon } from '../components/icons.js?v=b11e1d7b79ea2398';
+import { todayInVietnam } from '../domain/calendar.js?v=b11e1d7b79ea2398';
 import {
   displayDuration, recruitmentAmount, recruitmentTotals, recruitmentVnd,
-} from '../domain/recruitment.js?v=a472ade6cbaa7615';
-import { escapeHtml as html } from '../utils/html.js?v=a472ade6cbaa7615';
-import { invitationProgress } from './invitations.js?v=a472ade6cbaa7615';
+} from '../domain/recruitment.js?v=b11e1d7b79ea2398';
+import { escapeHtml as html } from '../utils/html.js?v=b11e1d7b79ea2398';
+import { invitationProgress } from './invitations.js?v=b11e1d7b79ea2398';
 
 const timingLabels = { instant: 'Cần người ngay', planned: 'Lên lịch trước' };
 const payLabels = { hourly: 'Theo giờ', fixed: 'Trọn gói mỗi người' };

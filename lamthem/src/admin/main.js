@@ -1,6 +1,6 @@
 
-import { createAuthGateway, readOAuthReturn } from '../services/account-auth.js?v=a472ade6cbaa7615';
-import { action, box, detail, empty, escape, icon, label, makeTable, modules, n, pairs, ref, tag, time, view, vnd } from './views.js?v=a472ade6cbaa7615';
+import { createAuthGateway, readOAuthReturn } from '../services/account-auth.js?v=b11e1d7b79ea2398';
+import { action, box, detail, empty, escape, icon, label, makeTable, modules, n, pairs, ref, tag, time, view, vnd } from './views.js?v=b11e1d7b79ea2398';
 
 const root = document.getElementById('stage');
 const navigation = document.getElementById('navigation');
@@ -554,7 +554,7 @@ document.addEventListener('keydown',event => {
 
 async function boot() {
   let config;
-  try { config=(await import('../auth-config.js?v=a472ade6cbaa7615')).default; }
+  try { config=(await import('../auth-config.js?v=b11e1d7b79ea2398')).default; }
   catch { gate('Môi trường hiện tại chưa kết nối với Làm Thêm.',false); return; }
   const api = new URL(config.url,location.href).href;
   client = globalThis.supabase.createClient(api, config.key, {

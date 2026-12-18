@@ -1,6 +1,6 @@
-import { relativeDate, timeRange } from '../domain/calendar.js?v=a472ade6cbaa7615';
-import { escapeHtml, ratingText, vnd } from '../utils/html.js?v=a472ade6cbaa7615';
-import { icon } from './icons.js?v=a472ade6cbaa7615';
+import { relativeDate, timeRange } from '../domain/calendar.js?v=b11e1d7b79ea2398';
+import { escapeHtml, ratingText, vnd } from '../utils/html.js?v=b11e1d7b79ea2398';
+import { icon } from './icons.js?v=b11e1d7b79ea2398';
 
 export function photo(filename, className) {
   return `<img class="${className}" src="./assets/${filename}" alt="" decoding="async">`;

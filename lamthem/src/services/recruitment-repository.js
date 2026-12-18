@@ -1,4 +1,4 @@
-import { recruitmentPayload } from '../domain/recruitment.js?v=a472ade6cbaa7615';
+import { recruitmentPayload } from '../domain/recruitment.js?v=b11e1d7b79ea2398';
 
 export function createRecruitmentRepository(client) {
   async function owned(result, owner) {

@@ -1,5 +1,5 @@
-import { jobWhen, meta, photo, rowButton } from '../components/cards.js?v=a472ade6cbaa7615';
-import { vnd, ratingText } from '../utils/html.js?v=a472ade6cbaa7615';
+import { jobWhen, meta, photo, rowButton } from '../components/cards.js?v=b11e1d7b79ea2398';
+import { vnd, ratingText } from '../utils/html.js?v=b11e1d7b79ea2398';
 
 export const JOB_TABS = [
   { id: 'invitations', name: 'Lời mời' },

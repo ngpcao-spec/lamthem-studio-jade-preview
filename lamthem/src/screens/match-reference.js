@@ -1,5 +1,5 @@
-import { currentPosition } from '../services/live-availability.js?v=a472ade6cbaa7615';
-import { escapeHtml as html } from '../utils/html.js?v=a472ade6cbaa7615';
+import { currentPosition } from '../services/live-availability.js?v=b11e1d7b79ea2398';
+import { escapeHtml as html } from '../utils/html.js?v=b11e1d7b79ea2398';
 
 const title = 'Địa chỉ tham chiếu';
 function form(label, feedback = '') {

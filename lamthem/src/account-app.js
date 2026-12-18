@@ -1,37 +1,37 @@
-import { readRules, showWeek, editDay } from './screens/schedule.js?v=a472ade6cbaa7615';
-import config from './auth-config.js?v=a472ade6cbaa7615';
-import { icon } from './components/icons.js?v=a472ade6cbaa7615';
-import { focusScreen, highlightNavigation, renderHeaderLocation, renderNavigation, screenLabel, tabFromHash, watchViewport } from './components/shell.js?v=a472ade6cbaa7615';
-import { monthDays, shiftDays, shiftMonths, todayInVietnam, weekDays } from './domain/calendar.js?v=a472ade6cbaa7615';
-import { notificationLink, notificationRoute } from './domain/notification-links.js?v=a472ade6cbaa7615';
-import { accountFavorites, accountSection, profileEditForm, renderAccountProfile, renderLogin } from './screens/account.js?v=a472ade6cbaa7615';
-import { renderCalendar } from './screens/calendar.js?v=a472ade6cbaa7615';
-import { createChat } from './screens/chat.js?v=a472ade6cbaa7615';
-import { renderHome, renderReadyCard, renderScheduleShortcut, renderUpcoming } from './screens/home.js?v=a472ade6cbaa7615';
-import { createInvitationInbox } from './screens/invitation-inbox.js?v=a472ade6cbaa7615';
-import { JOB_TABS, renderJobs } from './screens/jobs.js?v=a472ade6cbaa7615';
-import { liveAvailabilityEnd, liveAvailabilityForm } from './screens/live-availability.js?v=a472ade6cbaa7615';
-import { renderMessageCenter } from './screens/messages.js?v=a472ade6cbaa7615';
-import { createReferenceLocationEditor } from './screens/match-reference.js?v=a472ade6cbaa7615';
-import { createRecruitmentEditor } from './screens/recruitment-editor.js?v=a472ade6cbaa7615';
-import { renderRecruitmentList } from './screens/recruitment.js?v=a472ade6cbaa7615';
-import { createSettlement } from './screens/settlement.js?v=a472ade6cbaa7615';
-import { createReviewRepository, createReviews } from './screens/reviews.js?v=a472ade6cbaa7615';
-import { PROFILE_SECTIONS } from './screens/profile.js?v=a472ade6cbaa7615';
-import { createWorkerActivitiesEditor } from './screens/worker-activities.js?v=a472ade6cbaa7615';
-import { makeAuthReturnStore, openLamThemAccount, readOAuthReturn } from './services/account-auth.js?v=a472ade6cbaa7615';
-import { createInvitationRepository } from './services/invitation-repository.js?v=a472ade6cbaa7615';
-import { createChatRepository } from './services/chat-repository.js?v=a472ade6cbaa7615';
-import { createLiveAvailabilityRepository, currentPosition } from './services/live-availability.js?v=a472ade6cbaa7615';
-import { createMatchingRepository } from './services/matching-repository.js?v=a472ade6cbaa7615';
-import { createProfileRepository, normalizeProfileInput } from './services/profile-repository.js?v=a472ade6cbaa7615';
-import { openGoogleWindow, returnGoogleToOpener, takeGoogleReturnWindow, takeGoogleWindowReturn } from './services/pwa-oauth.js?v=a472ade6cbaa7615';
-import { createRecruitmentRepository } from './services/recruitment-repository.js?v=a472ade6cbaa7615';
-import { createSettlementRepository } from './services/settlement-repository.js?v=a472ade6cbaa7615';
-import { createWorkerActivitiesRepository } from './services/worker-activities-repository.js?v=a472ade6cbaa7615';
-import { escapeHtml } from './utils/html.js?v=a472ade6cbaa7615';
-import { createLamThemPush } from './services/web-push.js?v=a472ade6cbaa7615';
-import { pushSettings } from './screens/push.js?v=a472ade6cbaa7615';
+import { readRules, showWeek, editDay } from './screens/schedule.js?v=b11e1d7b79ea2398';
+import config from './auth-config.js?v=b11e1d7b79ea2398';
+import { icon } from './components/icons.js?v=b11e1d7b79ea2398';
+import { focusScreen, highlightNavigation, renderHeaderLocation, renderNavigation, screenLabel, tabFromHash, watchViewport } from './components/shell.js?v=b11e1d7b79ea2398';
+import { monthDays, shiftDays, shiftMonths, todayInVietnam, weekDays } from './domain/calendar.js?v=b11e1d7b79ea2398';
+import { notificationLink, notificationRoute } from './domain/notification-links.js?v=b11e1d7b79ea2398';
+import { accountFavorites, accountSection, profileEditForm, renderAccountProfile, renderLogin } from './screens/account.js?v=b11e1d7b79ea2398';
+import { renderCalendar } from './screens/calendar.js?v=b11e1d7b79ea2398';
+import { createChat } from './screens/chat.js?v=b11e1d7b79ea2398';
+import { renderHeroHours, renderHome, renderReadyCard, renderScheduleShortcut, renderUpcoming } from './screens/home.js?v=b11e1d7b79ea2398';
+import { createInvitationInbox } from './screens/invitation-inbox.js?v=b11e1d7b79ea2398';
+import { JOB_TABS, renderJobs } from './screens/jobs.js?v=b11e1d7b79ea2398';
+import { liveAvailabilityEnd, liveAvailabilityForm } from './screens/live-availability.js?v=b11e1d7b79ea2398';
+import { renderMessageCenter } from './screens/messages.js?v=b11e1d7b79ea2398';
+import { createReferenceLocationEditor } from './screens/match-reference.js?v=b11e1d7b79ea2398';
+import { createRecruitmentEditor } from './screens/recruitment-editor.js?v=b11e1d7b79ea2398';
+import { renderRecruitmentList } from './screens/recruitment.js?v=b11e1d7b79ea2398';
+import { createSettlement } from './screens/settlement.js?v=b11e1d7b79ea2398';
+import { createReviewRepository, createReviews } from './screens/reviews.js?v=b11e1d7b79ea2398';
+import { PROFILE_SECTIONS } from './screens/profile.js?v=b11e1d7b79ea2398';
+import { createWorkerActivitiesEditor } from './screens/worker-activities.js?v=b11e1d7b79ea2398';
+import { makeAuthReturnStore, openLamThemAccount, readOAuthReturn } from './services/account-auth.js?v=b11e1d7b79ea2398';
+import { createInvitationRepository } from './services/invitation-repository.js?v=b11e1d7b79ea2398';
+import { createChatRepository } from './services/chat-repository.js?v=b11e1d7b79ea2398';
+import { createLiveAvailabilityRepository, currentPosition } from './services/live-availability.js?v=b11e1d7b79ea2398';
+import { createMatchingRepository } from './services/matching-repository.js?v=b11e1d7b79ea2398';
+import { createProfileRepository, normalizeProfileInput } from './services/profile-repository.js?v=b11e1d7b79ea2398';
+import { openGoogleWindow, returnGoogleToOpener, takeGoogleReturnWindow, takeGoogleWindowReturn } from './services/pwa-oauth.js?v=b11e1d7b79ea2398';
+import { createRecruitmentRepository } from './services/recruitment-repository.js?v=b11e1d7b79ea2398';
+import { createSettlementRepository } from './services/settlement-repository.js?v=b11e1d7b79ea2398';
+import { createWorkerActivitiesRepository } from './services/worker-activities-repository.js?v=b11e1d7b79ea2398';
+import { escapeHtml } from './utils/html.js?v=b11e1d7b79ea2398';
+import { createLamThemPush } from './services/web-push.js?v=b11e1d7b79ea2398';
+import { pushSettings } from './screens/push.js?v=b11e1d7b79ea2398';
 
 const main = document.querySelector('#screen');
 const navigation = document.querySelector('#navigation');
@@ -198,8 +198,11 @@ async function loadSchedule(background = false) {
   }
   if (screen === 'calendar') renderAccount();
   else if (screen === 'home') {
+    const data = { ...schedule, today: todayInVietnam() };
     const shortcut = main.querySelector('.jade-schedule-link');
-    if (shortcut) shortcut.outerHTML = renderScheduleShortcut({ ...schedule, today: todayInVietnam() });
+    const hours = main.querySelector('.jade-hero-hours');
+    if (shortcut) shortcut.outerHTML = renderScheduleShortcut(data);
+    if (hours) hours.outerHTML = renderHeroHours(data);
   }
 }
 
@@ -561,7 +564,7 @@ function showSheet(title, body, surface) {
   if (!usesScreenNavigation && navigation.parentElement === sheet) sheet.before(navigation);
   sheetBody.scrollTop = 0;
   if (!sheet.open) sheet.showModal();
-  closeButton.focus({ preventScroll: true });
+  (usesScreenNavigation ? sheetTitle : closeButton).focus({ preventScroll: true });
 }
 
 function announce(message) {
