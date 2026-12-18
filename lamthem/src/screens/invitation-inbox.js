@@ -1,6 +1,6 @@
-import { invitationDetail, invitationList, invitationMessages, invitationNotifications } from './invitations.js?v=b11e1d7b79ea2398';
-import { currentPosition } from '../services/live-availability.js?v=b11e1d7b79ea2398';
-import { resolutionForm, resolutionReason } from './mission-resolution.js?v=b11e1d7b79ea2398';
+import { invitationDetail, invitationList, invitationMessages, invitationNotifications } from './invitations.js?v=b93e5e557ac2006b';
+import { currentPosition } from '../services/live-availability.js?v=b93e5e557ac2006b';
+import { resolutionForm, resolutionReason } from './mission-resolution.js?v=b93e5e557ac2006b';
 
 const empty = () => ({ items: [], next: null, ready: false, loading: false, error: false });
 const detailTitle = 'Lời mời làm việc';

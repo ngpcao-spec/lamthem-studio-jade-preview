@@ -1,4 +1,4 @@
-import { availabilityEnd, shiftDays, suggestedEnd, timeInVietnam, todayInVietnam } from '../domain/calendar.js?v=b11e1d7b79ea2398';
+import { availabilityEnd, shiftDays, suggestedEnd, timeInVietnam, todayInVietnam } from '../domain/calendar.js?v=b93e5e557ac2006b';
 
 export function liveAvailabilityEnd(day, time, now = new Date()) {
   if (day !== todayInVietnam(now)) return null;

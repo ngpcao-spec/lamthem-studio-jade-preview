@@ -1,8 +1,8 @@
-import { icon } from '../components/icons.js?v=b11e1d7b79ea2398';
-import { meta, rowButton } from '../components/cards.js?v=b11e1d7b79ea2398';
-import { escapeHtml } from '../utils/html.js?v=b11e1d7b79ea2398';
-import { googleAvatar, RADIUS_OPTIONS } from '../services/profile-repository.js?v=b11e1d7b79ea2398';
-import { PROFILE_SECTIONS } from './profile.js?v=b11e1d7b79ea2398';
+import { icon } from '../components/icons.js?v=b93e5e557ac2006b';
+import { meta, rowButton } from '../components/cards.js?v=b93e5e557ac2006b';
+import { escapeHtml } from '../utils/html.js?v=b93e5e557ac2006b';
+import { googleAvatar, RADIUS_OPTIONS } from '../services/profile-repository.js?v=b93e5e557ac2006b';
+import { PROFILE_SECTIONS } from './profile.js?v=b93e5e557ac2006b';
 
 const googleMark = `<svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 48 48">
   <path fill="#4285F4" d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11a9.4 9.4 0 0 1-4.1 6.2v5.1h6.6c3.8-3.5 6.1-8.7 6.1-15z"/>
@@ -16,7 +16,7 @@ export function renderLogin({ status, message, sandbox }) {
   const connecting = status === 'connecting' || status === 'oauth-window';
   return `<section class="card login-card" aria-labelledby="login-title">
     <div class="login-landscape">
-      <img class="city-art" src="./assets/studio-jade/calendar.webp" alt="" width="820" height="430" fetchpriority="high">
+      <img class="city-art" src="./assets/studio-jade/calendar-mobile.webp" alt="" width="780" height="434" fetchpriority="high">
     </div>
     <div class="login-content">
       ${meta('pin', 'Nha Trang')}

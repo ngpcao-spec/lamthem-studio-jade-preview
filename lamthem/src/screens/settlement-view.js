@@ -1,6 +1,6 @@
-import { TIME_ZONE, timeInVietnam } from '../domain/calendar.js?v=b11e1d7b79ea2398';
-import { recruitmentVnd as vnd } from '../domain/recruitment.js?v=b11e1d7b79ea2398';
-import { escapeHtml as html } from '../utils/html.js?v=b11e1d7b79ea2398';
+import { TIME_ZONE, timeInVietnam } from '../domain/calendar.js?v=b93e5e557ac2006b';
+import { recruitmentVnd as vnd } from '../domain/recruitment.js?v=b93e5e557ac2006b';
+import { escapeHtml as html } from '../utils/html.js?v=b93e5e557ac2006b';
 
 const states = {
   unpaid: 'Chưa thanh toán',

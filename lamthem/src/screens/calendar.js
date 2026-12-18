@@ -1,9 +1,9 @@
-import { icon } from '../components/icons.js?v=b11e1d7b79ea2398';
-import { rowButton } from '../components/cards.js?v=b11e1d7b79ea2398';
-import { escapeHtml as html } from '../utils/html.js?v=b11e1d7b79ea2398';
+import { icon } from '../components/icons.js?v=b93e5e557ac2006b';
+import { rowButton } from '../components/cards.js?v=b93e5e557ac2006b';
+import { escapeHtml as html } from '../utils/html.js?v=b93e5e557ac2006b';
 import {
   daySchedule, longDate, monthDays, monthLabel, SHORT_WEEKDAYS, WEEKDAYS, weekDays, timeRange,
-} from '../domain/calendar.js?v=b11e1d7b79ea2398';
+} from '../domain/calendar.js?v=b93e5e557ac2006b';
 
 function renderDate(day, calendar, data, slots) {
   const selected = day === calendar.day;

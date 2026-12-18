@@ -1,4 +1,4 @@
-import { escapeHtml } from '../utils/html.js?v=b11e1d7b79ea2398';
+import { escapeHtml } from '../utils/html.js?v=b93e5e557ac2006b';
 
 const labels = {
   loading: 'Đang kiểm tra thông báo…',

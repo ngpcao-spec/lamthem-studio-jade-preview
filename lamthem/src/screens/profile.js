@@ -1,6 +1,6 @@
-import { meta, photo, rowButton } from '../components/cards.js?v=b11e1d7b79ea2398';
-import { icon } from '../components/icons.js?v=b11e1d7b79ea2398';
-import { ratingText } from '../utils/html.js?v=b11e1d7b79ea2398';
+import { meta, photo, rowButton } from '../components/cards.js?v=b93e5e557ac2006b';
+import { icon } from '../components/icons.js?v=b93e5e557ac2006b';
+import { ratingText } from '../utils/html.js?v=b93e5e557ac2006b';
 
 export const PROFILE_SECTIONS = [
   { id: 'info', title: 'Thông tin cá nhân', glyph: 'person' },
