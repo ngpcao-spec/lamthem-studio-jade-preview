@@ -1,0 +1,158 @@
+import { isDay, isTime, shiftDays, shortDate, timeInVietnam, timeRange, todayInVietnam, vietnamInstant, weekdayIndex } from '../domain/calendar.js?v=6997e63d0919e778';
+import { recruitmentVnd } from '../domain/recruitment.js?v=6997e63d0919e778';
+import { icon } from '../components/icons.js?v=6997e63d0919e778';
+import { jadeCategory } from '../components/jade-illustrations.js?v=6997e63d0919e778';
+import { escapeHtml } from '../utils/html.js?v=6997e63d0919e778';
+import { upcomingMission, upcomingMissionAction } from './invitations.js?v=6997e63d0919e778';
+
+const countFormat = new Intl.NumberFormat('vi-VN');
+const missionIcons = {
+  food: 'utensils', hotel: 'briefcase', home: 'sparkles', event: 'people',
+  shop: 'bag', handling: 'box', delivery: 'box', office: 'list', media: 'photo',
+};
+
+export function homeCount(value) {
+  return Number.isSafeInteger(value) && value >= 0 ? countFormat.format(value) : '—';
+}
+
+export function availabilityLabel(expiry, now = new Date()) {
+  if (!expiry || expiry <= now) return 'Bật để nhận lời mời';
+  const day = todayInVietnam(new Date(expiry)) === todayInVietnam(now) ? 'hôm nay' : 'ngày mai';
+  return `Đến ${timeInVietnam(expiry)} ${day}`;
+}
+
+export function renderReadyCard(state) {
+  const waiting = state.availabilityStatus === 'loading' || state.availabilityStatus === 'saving';
+  const failed = state.availabilityStatus === 'error';
+  const active = !failed && Boolean(state.availabilityUntil && state.availabilityUntil > Date.now());
+  const caption = waiting ? 'Đang cập nhật…'
+    : failed ? 'Thử lại' : availabilityLabel(state.availabilityUntil);
+  const switchState = failed ? '' : `role="switch" aria-checked="${active}"`;
+  return `<button class="jade-home-status" id="availability-switch" type="button" ${switchState}
+      aria-labelledby="ready-title" aria-describedby="availability-caption" data-action="availability" ${waiting ? 'disabled' : ''}>
+    <span class="jade-status-icon">${icon('calendarCheck')}</span>
+    <span class="jade-status-copy">
+      <strong id="ready-title">Sẵn sàng<span class="jade-ready-dot" aria-hidden="true"></span></strong>
+      <small id="availability-caption">${caption}</small>
+    </span>
+  </button>`;
+}
+
+function statusLink(action, glyph, key, count, label) {
+  return `<button class="jade-home-status" type="button" data-action="${action}">
+    <span class="jade-status-icon">${icon(glyph)}</span>
+    <span class="jade-status-copy">
+      <strong data-home-${key}-count>${homeCount(count)}</strong><small>${label}</small>
+    </span>
+  </button>`;
+}
+
+function homeAction(action, glyph, title, description, primary = false) {
+  return `<button class="jade-home-action${primary ? ' jade-home-action-primary' : ''}" type="button" data-action="${action}">
+    <span class="jade-home-action-icon">${icon(glyph)}</span>
+    <strong>${title}</strong>
+    <span class="jade-home-action-copy">${description}</span>
+    <span class="jade-home-action-arrow">${icon('arrow')}</span>
+  </button>`;
+}
+
+export function renderHome(data, state, savedNeeds = '') {
+  return `<div class="jade-home">
+    <section class="jade-hero">
+      <picture><source media="(min-width: 700px)" srcset="./assets/studio-jade/calendar-wide.webp">
+      <img src="./assets/studio-jade/calendar-mobile.webp" alt="" width="780" height="434" fetchpriority="high"></picture>
+      <h1>Việc làm theo<br>lịch của bạn</h1>
+      ${renderHeroHours(data)}
+    </section>
+    <section class="jade-home-statuses" aria-label="Trạng thái công việc">
+      ${renderReadyCard(state)}
+      ${statusLink('home-invitations', 'mail', 'invitation', data.pendingInvitations, 'Lời mời mới')}
+      ${statusLink('home-accepted', 'calendar', 'mission', data.homeMissions?.length, 'Công việc sắp tới')}
+    </section>
+    <div class="jade-home-actions">
+      ${homeAction('home-invitations', 'search', 'Tìm việc', 'Việc làm phù hợp với lịch của bạn', true)}
+      ${homeAction('focus-recruitment', 'people', 'Tìm người', 'Đăng việc và tìm người làm phù hợp')}
+    </div>
+    <section class="jade-home-upcoming" aria-labelledby="upcoming-title">
+      <div class="jade-upcoming-heading">
+        <h2 id="upcoming-title">Công việc sắp tới</h2>
+        <button class="jade-see-all" type="button" data-action="home-accepted">Xem tất cả ${icon('chevronRight')}</button>
+      </div>
+      <div data-home-upcoming>${renderUpcoming(data)}</div>
+    </section>
+    ${renderScheduleShortcut(data)}
+    <div data-saved-needs-home>${savedNeeds}</div>
+  </div>`;
+}
+
+function todayHours(data) {
+  const slots = data.today ? data.exceptions?.[data.today] ?? data.weekly?.[weekdayIndex(data.today)] ?? [] : [];
+  return slots.map(timeRange);
+}
+
+export function renderHeroHours(data) {
+  const hours = todayHours(data);
+  const slot = hours.length === 1 ? hours[0] : '';
+  return '<span class="jade-hero-hours" aria-hidden="true"' + (slot ? '' : ' hidden') + '>' + escapeHtml(slot) + '</span>';
+}
+
+export function renderScheduleShortcut(data) {
+  const hours = todayHours(data);
+  const description = hours.length ? 'Đang có: ' + hours.join(' · ') : 'Xem và chỉnh các khung giờ rảnh';
+  return `<a class="jade-schedule-link" href="#/calendar">
+    <span class="jade-schedule-icon">${icon('calendar')}</span>
+    <span><strong>Lịch rảnh của bạn</strong><small>${escapeHtml(description)}</small></span>
+    ${icon('chevronRight')}</a>`;
+}
+
+export function collectHomeMissions(bookings, accepted, now = Date.now()) {
+  const details = new Map(accepted.map(item => [item.id, item]));
+  const missions = new Map();
+  for (const slot of bookings) {
+    const { id, title, day, start, end } = slot;
+    if (!id || !title || !isDay(day) || !isTime(start) || !(isTime(end) || end === '24:00') || start >= end) continue;
+    if (vietnamInstant(day, end) <= now) continue;
+    const detail = details.get(id);
+    if (detail?.state === 'cancelled') continue;
+    const startsAt = vietnamInstant(day, start);
+    if (missions.get(id)?.startsAt <= startsAt) continue;
+    missions.set(id, { id, title, day, start, end, startsAt, detail });
+  }
+  return [...missions.values()].sort((left, right) => left.startsAt - right.startsAt);
+}
+
+function renderMissionCard(mission, today, next) {
+  const { id, title, day, detail } = mission;
+  const terms = next?.id === id ? next : detail;
+  const category = jadeCategory(terms?.category_code, title);
+  const glyph = category === 'food' && /cà phê|pha chế/iu.test(title) ? 'cup' : missionIcons[category] ?? 'briefcase';
+  const date = day === today ? 'Hôm nay' : day === shiftDays(today, 1) ? 'Ngày mai' : shortDate(day);
+  const schedule = `${date} · ${timeRange(mission)}`;
+  const unit = terms?.pay_type === 'hourly' ? '/giờ' : terms?.pay_type === 'fixed' ? '/người' : '';
+  const pay = unit && Number.isSafeInteger(terms.pay_vnd) && terms.pay_vnd > 0 ? recruitmentVnd(terms.pay_vnd) + unit : '';
+  const action = next?.id === id ? upcomingMissionAction(next) : '';
+  return `<li><button class="jade-home-mission" type="button" data-action="job" data-value="${escapeHtml(id)}">
+    <span class="jade-home-mission-icon">${icon(glyph)}</span>
+    <strong>${escapeHtml(title)}</strong>
+    ${terms?.area ? `<span class="jade-home-mission-meta">${icon('pin')}<span>${escapeHtml(terms.area)}</span></span>` : ''}
+    <span class="jade-home-mission-meta">${icon('calendar')}<span>${escapeHtml(schedule)}</span></span>
+    ${pay ? `<span class="jade-home-mission-pay">${escapeHtml(pay)}</span>` : ''}
+    ${action ? `<span class="jade-upcoming-next">${escapeHtml(action)}</span>` : ''}
+  </button></li>`;
+}
+
+export function renderUpcoming({ upcoming, homeMissions, today = todayInVietnam() }) {
+  const next = upcoming?.item;
+  const slotEnded = Date.parse(next?.next_slot?.end) <= Date.now();
+  const showBackup = next && (!homeMissions || (slotEnded && !homeMissions.some(mission => mission.id === next.id)));
+  const backup = showBackup ? upcomingMission(next) : '';
+  if (homeMissions?.length) {
+    return `<ul class="jade-home-carousel" data-home-carousel aria-label="Lịch đã xác nhận trong 30 ngày tới">
+      ${homeMissions.map(mission => renderMissionCard(mission, today, next)).join('')}
+    </ul>` + backup;
+  }
+  if (upcoming?.error) return '<div class="jade-home-empty" role="alert"><p>Chưa tải được công việc sắp tới.</p>'
+    + '<button class="button outline" type="button" data-action="upcoming-retry">Thử lại</button></div>' + backup;
+  if (!homeMissions) return '<p class="jade-home-empty" role="status">Đang tải công việc sắp tới…</p>' + backup;
+  return backup || '<p class="jade-home-empty">Chưa có công việc trong 30 ngày tới.</p>';
+}
