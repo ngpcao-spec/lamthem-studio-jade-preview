@@ -1,0 +1,7 @@
+.jade-fixture-banner{position:fixed;z-index:3;inset:auto 0 var(--nav-inset);padding:0 12px;display:flex;align-items:center;justify-content:center;gap:14px;background:#005d50;color:white;font:600 12px var(--jade-font)}
+.jade-fixture-banner a{display:inline-flex;align-items:center;min-height:44px;color:white;text-underline-offset:3px}
+.screen{padding-block-end:calc(var(--nav-inset) + 60px)}
+.jade-fixture-banner{position:static;inline-size:fit-content;max-inline-size:calc(100% - 16px);margin:0 auto 12px;border-radius:999px;background:#F7FCF9;color:#005D50;border:1px solid #CCE4DA}
+.jade-fixture-banner a{color:#005D50}.screen{padding-block-end:calc(var(--nav-inset) + 22px)}
+@media(min-width:980px){.jade-fixture-banner{position:absolute;inset:calc(15px + env(safe-area-inset-top, 0px)) 0 auto;margin:0 auto}}
+.jade-fixture-banner{position:static;z-index:auto;inset:auto;margin:0 auto calc(var(--nav-inset) + 18px)}
