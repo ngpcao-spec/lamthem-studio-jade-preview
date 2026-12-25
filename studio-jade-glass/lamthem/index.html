@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#EFF5F2">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Làm Thêm · Tìm người và sắp xếp công việc tại Nha Trang.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Làm Thêm</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icons/jade-180.png">
+  <link rel="icon" href="./icons/studio-jade-mark.svg" type="image/svg+xml">
+  <link id="lamthem-styles" rel="stylesheet" href="./src/styles.css?v=ec255046ac7b3a20">
+  <script defer src="./vendor/supabase.js"></script>
+  <script type="module" src="./preview.mjs?v=f43843904308"></script>
+<meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="./preview.css"></head>
+<body>
+  <button class="skip-link" type="button" data-action="skip">Đến nội dung chính</button>
+  <header class="app-header shell">
+    <a class="brand" href="#/home" aria-label="Làm Thêm, trang chủ">
+      <img src="./icons/studio-jade-mark.svg" width="38" height="38" alt="">
+      <span>Làm Thêm</span>
+    </a>
+    <div id="header-actions"></div>
+  </header>
+  <aside class="jade-fixture-banner" aria-label="Chế độ thử nghiệm">Dữ liệu minh họa <a href="?persona=worker#/home">Người làm</a> <a href="?persona=requester#/home">Người thuê</a></aside><main class="shell screen" id="screen" tabindex="-1">
+    <noscript>Làm Thêm cần JavaScript để hiển thị bản dùng thử.</noscript>
+  </main>
+  <nav class="app-nav" id="navigation" aria-label="Điều hướng chính"></nav>
+  <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+    <div class="sheet-panel">
+      <header class="sheet-heading">
+        <h2 id="sheet-title" tabindex="-1"></h2>
+        <button class="icon-button" id="sheet-close" type="button" data-action="close" aria-label="Đóng"></button>
+      </header>
+      <div class="sheet-body" id="sheet-body"></div>
+    </div>
+  </dialog>
+  <p class="toast" id="toast" role="status"></p>
+</body>
+</html>

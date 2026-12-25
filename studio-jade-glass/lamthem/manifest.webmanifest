@@ -1,0 +1,24 @@
+{
+  "id": "/lamthem-studio-jade-preview/studio-jade-glass/lamthem/",
+  "name": "Làm Thêm · Studio Jade Glass thử nghiệm",
+  "short_name": "Jade Glass thử",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EFF5F2",
+  "theme_color": "#087F6C",
+  "icons": [
+    {
+      "src": "./icons/jade-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/jade-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
